@@ -1,0 +1,17 @@
+{
+  "name": "discord-sheets-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that syncs server structure, members, and messages to a single Google Sheet tab.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "google-auth-library": "^10.9.0",
+    "googleapis": "^173.0.0",
+    "node-cron": "^3.0.3"
+  }
+}
